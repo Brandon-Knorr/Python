@@ -1,0 +1,22 @@
+[
+    {
+        "name": "kdjf",
+        "is_complete": false
+    },
+    {
+        "name": "Complete Python homework",
+        "is_complete": false
+    },
+    {
+        "name": "Study for math exam",
+        "is_complete": false
+    },
+    {
+        "name": "Finish Lab 2 turtle project",
+        "is_complete": true
+    },
+    {
+        "name": "Read chapter 5",
+        "is_complete": false
+    }
+]
